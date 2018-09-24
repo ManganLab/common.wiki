@@ -4,4 +4,4 @@ This is your number-one stop place to find information on all Mangan Lab activit
 
 ### Individual Wikis
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
- - <Links to individual wikis here>
+ - [insect eye simulator](https://github.com/ManganLab/insect-eye-simulator/wiki)
