@@ -4,5 +4,5 @@ This is your number-one stop place to find information on all Mangan Lab activit
 
 ### Individual Wikis
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
- - [getting started - PhDs](https://github.com/ManganLab/common/wiki/Getting-Started---PhD-Students)
+ - [getting started](https://github.com/ManganLab/common/wiki/Getting-Started---PhD-Students)
  - [insect eye simulator](https://github.com/ManganLab/insect-eye-simulator/wiki)
