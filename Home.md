@@ -6,6 +6,7 @@ This is your number-one stop place to find information on all Mangan Lab activit
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
  - [Getting Started](https://github.com/ManganLab/common/wiki/Getting-Started)
  - [Lab Resources](https://github.com/ManganLab/common/wiki/Resources)
+ - [Adding a New Repository Guidelines](https://github.com/ManganLab/common/wiki/Adding-a-New-Project)
 
 ### Individual Project Wikis
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
