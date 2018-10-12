@@ -1,5 +1,3 @@
-Welcome to the ManganLab!
-
 The information below should guide you through the working practices that we employ in our research team. We strongly advise you to adopt them initially - maintaining common practices is mutually beneficial and will ease your entry into the team. We are open to improving the work-flow at all times and this should be discussed at our fortnightly group meetings.
 
 ### Coding and Repository Structure
