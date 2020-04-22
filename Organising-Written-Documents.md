@@ -1,7 +1,7 @@
 ### Storage of Completed Written Documents
 All written documents (papers, posters, presentations etc.) must be stored in [the ManganLab team drive](https://drive.google.com/drive/u/1/folders/0AMGRNlMbUF5DUk9PVA) under the appropriate folder once complete. Please ensure that once you have finished the work, it is uploaded there using the naming convention laid out in the next section.
 
-If you wish to use Overleaf and/or synchronize your written documents with GitHub, please use the procedure below:
+If you wish to use Overleaf and/or synchronize your written documents with GitHub, please use the procedure below.
 
 ### Creation of Overleaf Document and Naming Convention
 The naming convention for written texts is described in this flowchart:
