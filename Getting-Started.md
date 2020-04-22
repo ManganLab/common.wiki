@@ -3,7 +3,7 @@ Welcome to the ManganLab!
 The steps below should guide you through the process of getting up and running with us.
 
 1. Read the [Style Guide and Best Practices page](https://github.com/ManganLab/common/wiki/Style-Guide-and-Best-Practices) in order to gain an understanding of the way the ManganLab operates and software that you may need to employ.
-2. Create a [GitHub](https://github.com/) account if needed, and [create a repository within the lab's area](https://github.com/ManganLab/common/wiki/Adding-a-New-Project).
+2. Create a [GitHub](https://github.com/) account if needed, and [create a repository within the lab's area](https://github.com/ManganLab/common/wiki/Adding-a-New-Code-Project).
 3. Sign up to ZenHub and [get clued in to our agile methodologies](https://github.com/ManganLab/common/wiki/ZenHub-Agile-Integration).
 4. [If using Overleaf] [Create an Overleaf account and configure it to work with your GitHub repository](https://github.com/ManganLab/common/wiki/Configuring-Overleaf).
 5. Register with ORCID [Post-docs, PhDs only]. [ORCID](https://orcid.org/) provides a unique identifier for academics that they can add to their work to ensure they get the credit they deserve. It also helps with scrapers that will auto-populate your Google Scholar account.  So go ahead and set-up an ORCID ID.
