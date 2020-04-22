@@ -8,7 +8,7 @@ Pages can be found in the sidebar and more directed information below.
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
  - [Getting Started](https://github.com/ManganLab/common/wiki/Getting-Started)
  - [Lab Resources](https://github.com/ManganLab/common/wiki/Resources)
- - [Guidelines For Adding a New Repository](https://github.com/ManganLab/common/wiki/Adding-a-New-Project)
+ - [Guidelines For Adding a Code New Repository](https://github.com/ManganLab/common/wiki/Adding-a-New-Project)
 
 ### Individual Project Wikis
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
