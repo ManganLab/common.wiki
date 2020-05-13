@@ -9,7 +9,7 @@ Listed below are links to wikis tracking individual projects being worked on by 
  - [Getting Started](https://github.com/ManganLab/common/wiki/Getting-Started)
  - [Lab Resources](https://github.com/ManganLab/common/wiki/Resources)
  - [Guidelines For Adding a New Code Repository](https://github.com/ManganLab/common/wiki/Adding-a-New-Code-Project)
- - [Guidelines For Adding a New Written Document Repository](https://github.com/ManganLab/common/wiki/Organising-Written-Documents)
+ - [Guidelines For Adding a New Written Document](https://github.com/ManganLab/common/wiki/Organising-Written-Documents)
 
 ### Individual Project Wikis
 Listed below are links to wikis tracking individual projects being worked on by members of the Mangan Lab:
